@@ -1,0 +1,7 @@
+# Contradiction Tracker (project folder: keeping-tag)
+
+- Product name: Contradiction Tracker
+- Logo: God
+- Mission: strengthen signal-to-noise ratio
+- Purpose: visibility into the totality of accountability of X accounts (contradictions over time)
+- Form: bot (v1)
